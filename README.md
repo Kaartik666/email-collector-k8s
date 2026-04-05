@@ -10,7 +10,7 @@ Users visit a simple web UI, enter an email address, and hit **Submit**. The ema
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 Aproject/
@@ -24,7 +24,7 @@ Aproject/
 
 ---
 
-## 🏗️ Architecture & Flow Diagram
+## Architecture & Flow Diagram
 
 ```
                         ┌─────────────────────────────────────────────────┐
