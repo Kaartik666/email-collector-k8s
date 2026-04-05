@@ -154,16 +154,3 @@ kubectl delete -f mongo.yaml
 ```
 
 ---
-
-## 📸 Screenshot
-
-> The app running at `http://127.0.0.1:<port>` after `minikube service frontend-service`
-
-![Email Collector UI](./screenshot.png)
-
----
-
-## 👤 Author
-
-**Raghav** — Kubernetes + Full-Stack Project  
-Feel free to ⭐ this repo if you found it helpful!
