@@ -1,10 +1,10 @@
-# 📧 Email Collector — Kubernetes Full-Stack App
+# Email Collector — Kubernetes Full-Stack App
 
 A full-stack **Email Collector** application deployed on **Kubernetes (Minikube)**, built with React (frontend), Node.js (backend), and MongoDB (database with persistent storage).
 
 ---
 
-## 🚀 What This Project Does
+## What This Project Does
 
 Users visit a simple web UI, enter an email address, and hit **Submit**. The email is sent to a Node.js backend API, stored in a **MongoDB database**, and can be listed or hidden on the page — all running inside a Kubernetes cluster with persistent storage via a **PersistentVolumeClaim (PVC)**.
 
@@ -59,7 +59,7 @@ Aproject/
 
 ---
 
-## 🔄 Request Flow (Step by Step)
+## Request Flow (Step by Step)
 
 ```
 1. User opens browser → http://127.0.0.1:<minikube-port>
@@ -82,7 +82,7 @@ Aproject/
          │
          ▼
 6. MongoDB stores data on PVC (/data/db)
-   → Data persists even if Pod restarts ✅
+   → Data persists even if Pod restarts
          │
          ▼
 7. Backend returns success → React shows "saved successfully!"
