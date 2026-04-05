@@ -90,7 +90,7 @@ Aproject/
 
 ---
 
-## ⚙️ Kubernetes Resources
+## Kubernetes Resources
 
 | Resource | Kind | Details |
 |---|---|---|
@@ -104,7 +104,7 @@ Aproject/
 
 ---
 
-## 🛠️ How to Run Locally
+## How to Run Locally
 
 ### Prerequisites
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
@@ -135,7 +135,7 @@ minikube service frontend-service
 
 ---
 
-## 📦 Docker Images Used
+## Docker Images Used
 
 | Service | Image |
 |---|---|
@@ -145,12 +145,3 @@ minikube service frontend-service
 
 ---
 
-## 🧹 Teardown
-
-```bash
-kubectl delete -f frontend.yaml
-kubectl delete -f backend.yaml
-kubectl delete -f mongo.yaml
-```
-
----
